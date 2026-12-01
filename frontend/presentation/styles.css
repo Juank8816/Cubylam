@@ -1,0 +1,178 @@
+:root{font:14px Arial,sans-serif;color:#193448;background:#eef3f7}*{box-sizing:border-box}body{margin:0}.top{background:white;border-bottom:4px solid #138dc3;padding:14px 5%;display:flex;gap:20px;align-items:center}.top img{height:78px;width:105px;object-fit:contain}.top h1{margin:0;color:#077bad;font-size:23px}.top p{margin:5px 0}main{max-width:1250px;margin:24px auto;padding:0 18px}.panel{background:white;border-radius:10px;box-shadow:0 3px 12px #152d4012;padding:22px;margin-bottom:18px}h2{color:#087bb1;margin:0 0 15px;font-size:20px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.wide{grid-column:span 3}label{font-weight:bold;font-size:12px}input,textarea,select{display:block;width:100%;padding:9px;border:1px solid #c7d4df;border-radius:5px;margin-top:5px;font:inherit}textarea{min-height:65px}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:1060px}th{background:#e4f2fa;font-size:11px;padding:9px}td{border-bottom:1px solid #dce6ec;padding:3px}td input{min-width:70px;font-size:12px;padding:7px}td:nth-child(2) input,td:nth-child(3) input{min-width:140px}.monto{text-align:right;white-space:nowrap}button{background:#087eb6;border:0;color:white;border-radius:5px;padding:10px 13px;cursor:pointer;font-weight:bold;margin-top:12px}.danger{background:#b83842}.acciones{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.acciones select{max-width:360px}.totales{margin:18px 0 0 auto;max-width:320px}.totales div{display:flex;justify-content:space-between;padding:7px;border-bottom:1px solid #e0e7ed}.totales .final{font-weight:bold;background:#e3f3fc}.muted{font-size:12px;color:#64798a}#error{color:#b62f3e}.printhead{display:none}.firma{margin-top:65px;display:flex;flex-direction:column;gap:3px}.linea{width:260px;border-top:1px solid #333;margin-bottom:6px}@media(max-width:700px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.top h1{font-size:17px}}
+@page{size:A4 portrait;margin:12mm 10mm}@media print{:root{background:white;color:#000;font-size:9px}.top,.no-print,.screen-title{display:none!important}main{max-width:none;margin:0;padding:0}.panel{box-shadow:none;padding:0;margin:0 0 14px;break-inside:avoid}.printhead{display:flex;justify-content:space-between;min-height:145px;gap:15px;margin-bottom:18px}.empresa{width:55%;display:flex;flex-direction:column;align-items:center;text-align:center;font-size:9px}.empresa img{height:88px;width:230px;object-fit:contain}.destino{width:42%;text-align:right}.destino h2{font-size:17px;color:#000;margin:0}.clienteprint{border:1px solid #bbb;padding:9px;margin-top:10px;text-align:left}.clienteprint div{display:flex;justify-content:space-between;gap:6px;margin:4px 0}.clienteprint span{text-align:right}table{min-width:0;table-layout:fixed}th{background:#ddd!important;print-color-adjust:exact;font-size:7px;padding:4px 1px;border:1px solid #bbb}td{border:1px solid #ccc;font-size:8px;padding:2px}td input{border:0;padding:0;margin:0;font-size:8px;min-width:0;width:100%;appearance:none}td:nth-child(2) input,td:nth-child(3) input{min-width:0}th:nth-child(1){width:4%}th:nth-child(2){width:15%}th:nth-child(3){width:20%}th:nth-child(4){width:7%}th:nth-child(5){width:12%}th:nth-child(6){width:6%}th:nth-child(7){width:13%}th:nth-child(8){width:7%}th:nth-child(9){width:16%}.totales{width:240px}.totales div{padding:4px}.totales .final{background:#ddd!important;print-color-adjust:exact}.condiciones h2{font-size:11px;color:#000}.condiciones .grid{grid-template-columns:repeat(3,1fr);gap:6px}.condiciones label{font-size:9px}.condiciones input,.condiciones textarea{font-size:9px;border:0;padding:1px;margin:2px 0}.firma{font-size:10px;break-inside:avoid;margin-top:60px}}
+
+/* Identidad corporativa CUBYLAM */
+:root{--amarillo:#f5c629;--azul:#103c8a;--rojo:#d9272f;--blanco:#fff;color:#1a2e4e;background:#f2f5fc;font-family:Arial,sans-serif}
+.top{background:linear-gradient(110deg,#fff 0%,#fff 30%,#123f90 30%,#102f6d 100%);border-bottom:7px solid var(--amarillo);box-shadow:0 6px 20px #132b5b20;padding:17px 5%}
+.top img{height:115px;width:160px;object-fit:contain;background:white;border-radius:12px;padding:5px}
+.top h1{color:white;font-size:clamp(20px,2.8vw,34px);letter-spacing:.5px}.top p.slogan{font-size:clamp(12px,1.6vw,18px);color:#ffda44;font-weight:800;letter-spacing:1px}
+.panel{border-top:4px solid var(--azul);border-radius:15px;box-shadow:0 8px 24px #102e6614;padding:24px}
+h2{color:var(--azul);font-weight:800}input:focus,select:focus,textarea:focus{outline:2px solid var(--amarillo);border-color:var(--azul)}
+button{background:var(--azul);border-radius:9px;padding:12px 17px;transition:transform .15s,background .15s;box-shadow:0 3px 8px #0a285d26}
+button:hover{transform:translateY(-2px);background:#2054b0}#imprimir{background:var(--rojo)}#agregar{background:#e6b718;color:#172e60}.danger{background:var(--rojo)}
+th{background:var(--azul);color:white}.totales .final{background:var(--amarillo);color:#102d68;font-size:16px;border-radius:6px;padding:12px}
+.observaciones{margin-top:24px;background:#fff4c9;border-left:7px solid var(--rojo);border-radius:8px;padding:18px;font-size:15px}
+.observaciones label{font-size:15px;color:#92232a}.observaciones textarea{background:#fffdf5;font-size:15px;min-height:88px;font-weight:600}
+.watermark{display:none}.firma strong{color:var(--azul)}
+@media(max-width:700px){.top{background:#123f90}.top img{height:85px;width:105px}}
+@media print{
+@page{size:A4 portrait;margin:11mm 10mm}
+:root{font-size:9px;color:#101010;background:white}
+main{position:relative}.watermark{display:block;position:fixed;z-index:-1;top:38%;left:24%;width:52%;height:220px;background:url('../assets/logo.jpg') center/contain no-repeat;opacity:.075}
+.printhead{min-height:155px}.empresa img{height:108px;width:245px;filter:none;box-shadow:none}.empresa strong{color:#103c8a;font-size:10px}
+.panel{border:0;box-shadow:none;border-radius:0;padding:0}.clienteprint{border:1px solid #aaa}
+th{background:#123f90!important;color:white!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.totales .final{background:#f5c629!important;color:#111!important;font-size:10px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.condiciones{margin-top:20px}.observaciones{margin-top:18px;background:#fff3c2!important;border-left:4px solid #d9272f;padding:10px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.observaciones label{font-size:11px;color:#8e1b20}.observaciones textarea{font-size:11px;font-weight:bold;background:transparent;border:0;padding:4px 0;min-height:45px;resize:none}
+.firma{margin-top:72px}.firma strong{color:#000}
+}
+
+/* Actualización corporativa: amarillo, azul, rojo y blanco */
+:root{background:#fff8dd;color:#122d65}
+body{background:linear-gradient(180deg,#fff2b2 0,#ffffff 330px)}
+.top{background:#103c8a;border-bottom:9px solid #f5c629;box-shadow:none;gap:30px}
+.top img{height:145px;width:205px;background:#fff;border-radius:0;padding:4px;box-shadow:none;filter:none;object-fit:contain}
+.top h1{color:#fff}.top .slogan{color:#ffdc46!important}
+.panel{background:#fffdf3;border:2px solid #f5c629;border-top:7px solid #103c8a}
+.panel h2{color:#103c8a}
+.panel .screen-title{color:#103c8a}
+.panel th{background:#f5c629;color:#092d73;border:1px solid #0c3a83}
+button{background:#103c8a;color:white;border:2px solid #f5c629}
+button:hover{background:#2055a8}
+#imprimir{background:#f5c629;color:#103c8a;border-color:#103c8a}
+#imprimir:hover{background:#ffe16a}
+.fecha-cotizacion{font-size:11px;font-weight:600;margin-top:6px;color:#103c8a}
+.pie-eslogan{text-align:center;font-weight:900;color:#103c8a;letter-spacing:1.1px;font-size:18px;margin:60px auto 25px;padding:18px;border-top:4px solid #f5c629}
+@media print{
+ body{background:white!important}
+ .printhead{min-height:170px;align-items:flex-start;margin-bottom:15px}
+ .empresa{width:54%;font-size:9px}
+ .empresa img{height:122px;width:265px;object-fit:contain;box-shadow:none!important;filter:none!important;padding:0;background:transparent}
+ .empresa strong{font-size:11px;color:#103c8a}
+ .destino{width:43%}.destino h2{color:#103c8a;font-size:18px}
+ .fecha-cotizacion{font-size:10px;margin:5px 0 8px}
+ .clienteprint{margin-top:7px}
+ .watermark{position:fixed;display:block;z-index:0;pointer-events:none;top:34%;left:22%;width:56%;height:270px;background:url('../assets/logo.jpg') center/contain no-repeat;opacity:.055}
+ .printhead,.panel,.firma,.pie-eslogan{position:relative;z-index:1}
+ th{background:#f5c629!important;color:#082e70!important;border:1px solid #103c8a!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .totales .final{background:#f5c629!important;color:#103c8a!important}
+ .pie-eslogan{font-size:13px;margin-top:48px;margin-bottom:0;padding:12px 0 0;border-top:3px solid #f5c629;color:#103c8a;break-inside:avoid}
+}
+
+/* Refinamiento de identidad visual: edición solicitada */
+.top{background:#103c8a!important;border-bottom:7px solid #f4c326!important}
+.top h1{color:#fff!important;text-shadow:none;line-height:1.2}
+.top img{height:155px;width:215px;object-fit:contain;background:#fff;filter:none!important;box-shadow:none!important}
+.pie-eslogan{display:flex;align-items:center;justify-content:center;gap:16px;border:0;margin:55px auto 22px;padding:18px 12px;background:linear-gradient(90deg,#fff 0%,#fff8db 50%,#fff 100%);color:#123c87;letter-spacing:1.3px;font-size:clamp(14px,2vw,23px);font-weight:900;text-align:center}
+.pie-eslogan-linea{height:3px;max-width:95px;flex:1;background:linear-gradient(90deg,#e62b35,#f5c629,#123c87);border-radius:8px}
+.pie-eslogan-texto em{font-style:normal;color:#c91f30}
+@media print{
+ .watermark{display:block!important;position:fixed!important;inset:12% 7% 12% 7%!important;width:auto!important;height:auto!important;background-image:url('../assets/logo-corporativo.png')!important;background-repeat:no-repeat!important;background-position:center!important;background-size:contain!important;opacity:.065!important;z-index:0!important;pointer-events:none!important}
+ main{isolation:isolate}
+ .printhead,.panel,.firma,.pie-eslogan{position:relative;z-index:1;background-color:transparent}
+ .empresa img{height:130px;width:270px;object-fit:contain;filter:none!important;box-shadow:none!important}
+ .pie-eslogan{display:flex!important;background:transparent!important;font-size:13px!important;gap:9px;margin-top:40px;padding:14px 0 0;border-top:2px solid #f5c629;letter-spacing:1px;break-inside:avoid}
+ .pie-eslogan-linea{max-width:55px;height:2px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .pie-eslogan-texto em{color:#bd1727!important}
+}
+
+/* Pie corporativo repetido en cada hoja impresa */
+@media print {
+  @page { size: A4 portrait; margin: 11mm 10mm 28mm; }
+  .pie-eslogan {
+    position: fixed !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: -19mm !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 7mm 0 0 !important;
+    border-top: 2.5px solid #f5c629 !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 9px !important;
+    font-size: 12px !important;
+    letter-spacing: .8px !important;
+    background: white !important;
+    z-index: 5 !important;
+    break-inside: avoid;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .pie-eslogan-texto { white-space: nowrap; }
+  .pie-eslogan-linea { flex: 1; max-width: 50px; }
+  .watermark { z-index: 0 !important; }
+  .printhead, .panel, .firma { position: relative; z-index: 1; }
+}
+
+/* VERSION 2026-11-23: pie fijo en TODAS las paginas impresas */
+@media screen { .pie-eslogan { max-width: 1200px; } }
+@media print {
+  @page { size: A4 portrait; margin: 12mm 10mm 29mm 10mm; }
+  html, body { overflow: visible !important; transform: none !important; filter: none !important; }
+  main { isolation: auto !important; transform: none !important; overflow: visible !important; }
+  .pie-eslogan {
+    position: fixed !important; bottom: -23mm !important; left: 0 !important; right: 0 !important;
+    width: 100% !important; height: 19mm !important; margin: 0 !important; padding: 4mm 0 1mm !important;
+    background: #fff !important; border-top: 2.5px solid #f5c629 !important;
+    display: flex !important; align-items: center !important; justify-content: center !important;
+    z-index: 999 !important; box-shadow: none !important; font-size: 12px !important;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .pie-eslogan-texto { white-space: nowrap; }
+  .watermark { position: fixed !important; z-index: -1 !important; pointer-events: none !important;
+    inset: 22% 14% !important; width: auto !important; height: auto !important;
+    background: url('../assets/logo-corporativo.png') center/contain no-repeat !important; opacity: .055 !important; }
+  .panel { break-inside: auto !important; }
+  .firma { break-inside: avoid !important; }
+}
+
+/* Ajuste solicitado: espacio entre logotipo y razón social */
+.empresa img { display:block; margin-bottom:16px !important; }
+.empresa strong { display:block; line-height:1.35; }
+@media print {
+  @page { size: A4 portrait; margin: 12mm 10mm 30mm 10mm; }
+  .empresa img { margin-bottom: 5mm !important; }
+  .pie-eslogan { position:fixed !important; bottom:-23mm !important; left:0 !important; right:0 !important; margin:0 !important; }
+}
+
+/* CORRECCION: firma y eslogan forman un mismo bloque indivisible.
+   No se utiliza position:fixed: nunca se crea una hoja solo para el eslogan. */
+.cierre-cotizacion { width:100%; }
+@media print {
+  @page { size: A4 portrait; margin: 12mm 10mm 12mm; }
+  .cierre-cotizacion {
+    display: flex !important;
+    flex-direction: column !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    min-height: 78mm;
+    margin-top: 8mm;
+    position: relative !important;
+    z-index: 2 !important;
+  }
+  .cierre-cotizacion .firma {
+    margin-top: 0 !important;
+    break-inside: avoid !important;
+  }
+  .cierre-cotizacion .pie-eslogan {
+    position: static !important;
+    inset: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    right: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: auto 0 0 !important;
+    padding: 5mm 0 2mm !important;
+    border-top: 2.5px solid #f5c629 !important;
+    background: transparent !important;
+    z-index: 2 !important;
+    display: flex !important;
+    justify-content: center !important;
+    break-inside: avoid !important;
+  }
+  .cierre-cotizacion .pie-eslogan-texto { white-space: nowrap; }
+}

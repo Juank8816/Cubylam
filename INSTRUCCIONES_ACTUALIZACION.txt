@@ -1,0 +1,10 @@
+CUBYLAM - CORRECCION FIRMA Y ESLOGAN
+
+La firma y el eslogan ahora estan en un mismo bloque, evitando que el eslogan pase solo a otra hoja. El eslogan se coloca debajo de la firma, hacia el final del bloque.
+
+IMPORTANTE: antes de actualizar, haga copia de seguridad de la carpeta data de su instalacion. No reemplace ni elimine su base de datos.
+
+Iniciar: python app.py
+Imprimir: Ctrl+P, papel A4, escala 100%, graficos de fondo activados.
+
+Si la cotizacion tiene demasiados productos, el bloque completo de firma y eslogan pasa a la siguiente hoja para no separarse.

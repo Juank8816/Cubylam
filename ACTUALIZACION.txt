@@ -1,0 +1,7 @@
+CUBYLAM - Actualizacion de encabezado y pie de pagina
+- Separacion de 16px (5mm al imprimir) entre logotipo y razon social.
+- Eslogan fijo en pie de cada pagina impresa.
+- Conserva logo corporativo, marca de agua y funcionalidad previa.
+INSTALACION: Respaldar carpeta actual. Copiar los archivos nuevos sin sobrescribir data/cotizaciones.sqlite3.
+EJECUCION: python app.py
+IMPRESION: A4, activar graficos de fondo, desactivar encabezados y pies del navegador.
