@@ -1,0 +1,11 @@
+Copie los archivos sobre una copia de su proyecto original, conservando data/cotizaciones.sqlite3 y .git.
+CMD: python -m venv .venv (solo si no existe)
+.venv\Scripts\activate
+pip install -r requirements.txt
+copy .env.example .env (solo si no existe)
+Edite .env y coloque la contraseña MySQL. No publique .env.
+python app.py
+Abra http://127.0.0.1:5000
+El catálogo consulta MySQL; las cotizaciones siguen en SQLite. No se modifica la tabla lista_precios.
+Confirme si los precios del catálogo incluyen IVA antes de agregar productos; el formulario permite elegir. IVA inicial 19%, editable.
+Para Render se requiere un servidor MySQL accesible desde Render y variables de entorno. No exponga el puerto de su PC a Internet.

@@ -1,7 +1,7 @@
 from flask import Blueprint,jsonify,request
 from backend.domain.cotizacion import calcular_item
 
-def crear_api(service):
+def crear_api(service, productos=None):
     api=Blueprint('api',__name__,url_prefix='/api')
     @api.get('/health')
     def health(): return jsonify(status='ok',service='cubylam')
@@ -26,4 +26,12 @@ def crear_api(service):
     def eliminar(numero):
         if service.eliminar(numero): return jsonify(ok=True)
         return jsonify(error='Cotización no encontrada'),404
+    @api.get('/productos')
+    def buscar_productos():
+        try:
+            return jsonify(productos.buscar(request.args.get('q','').strip()[:200]))
+        except Exception:
+            from flask import current_app
+            current_app.logger.exception('Error consultando catálogo MySQL')
+            return jsonify(error='No se pudo consultar MySQL. Verifica el servicio y la configuración .env.'),503
     return api
